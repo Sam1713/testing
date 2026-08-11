@@ -1,0 +1,5 @@
+# pack-refs with: peeled
+0be3ff6e754f46a95814aeaf6c1fef5a93c24903 refs/heads/main
+0be3ff6e754f46a95814aeaf6c1fef5a93c24903 refs/heads/master
+ee0a4a515e13d82e010d267d5ab8ffbc7a5b1ef5 refs/remotes/origin/main
+ee0a4a515e13d82e010d267d5ab8ffbc7a5b1ef5 refs/remotes/origin/master
